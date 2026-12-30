@@ -1,0 +1,5 @@
+import HalfLinePLaplacian
+
+#print axioms HalfLinePLaplacian.right_flank_required
+#print axioms HalfLinePLaplacian.secant_strict
+#print axioms HalfLinePLaplacian.wall_contradiction

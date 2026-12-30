@@ -1,0 +1,71 @@
+=== 1. Half-Line Convex Ratio Excess Across p in {1.5, 2.0, 2.5} and BCs D, N ===
+
+  [p=1.5, bc=D] Linear half-line benchmark (L=10.0): lam1=2.34553891, lam2=3.78649375, R=1.61433850 (6dp=1.614338)
+    V(x) = x^2                                    : lam1= 2.81660, lam2= 5.60021, R=1.988287, R-R_lin=+0.373949
+    V(x) = x^3                                    : lam1= 3.08473, lam2= 6.85414, R=2.221959, R-R_lin=+0.607620
+    V(x) = max(0, x - 1) (flat shelf)             : lam1= 1.45678, lam2= 2.87048, R=1.970428, R-R_lin=+0.356090
+    V(x) = 0.2*x + 2*max(0, x - 0.8)              : lam1= 2.37256, lam2= 4.63084, R=1.951832, R-R_lin=+0.337494
+    V(x) = 0.5*x + max(0, x-0.6) + max(0, x-1.5)  : lam1= 2.53828, lam2= 4.79943, R=1.890816, R-R_lin=+0.276477
+    V(x) = cosh(x) - 1                            : lam1= 2.30143, lam2= 4.86574, R=2.114221, R-R_lin=+0.499882
+    V(x) = exp(x) - 1                             : lam1= 3.56747, lam2= 6.90903, R=1.936672, R-R_lin=+0.322333
+
+  [p=1.5, bc=N] Linear half-line benchmark (L=10.0): lam1=1.25765108, lam2=3.10654660, R=2.47011803 (6dp=2.470118)
+    V(x) = x^2                                    : lam1= 1.25117, lam2= 4.24662, R=3.394121, R-R_lin=+0.924003
+    V(x) = x^3                                    : lam1= 1.25992, lam2= 4.97140, R=3.945803, R-R_lin=+1.475685
+    V(x) = max(0, x - 1) (flat shelf)             : lam1= 0.60338, lam2= 2.23647, R=3.706590, R-R_lin=+1.236472
+    V(x) = 0.2*x + 2*max(0, x - 0.8)              : lam1= 1.01710, lam2= 3.60399, R=3.543396, R-R_lin=+1.073278
+    V(x) = 0.5*x + max(0, x-0.6) + max(0, x-1.5)  : lam1= 1.17941, lam2= 3.72364, R=3.157212, R-R_lin=+0.687094
+    V(x) = cosh(x) - 1                            : lam1= 0.99106, lam2= 3.58438, R=3.616709, R-R_lin=+1.146591
+    V(x) = exp(x) - 1                             : lam1= 1.69266, lam2= 5.24285, R=3.097406, R-R_lin=+0.627288
+
+  [p=2.0, bc=D] Linear half-line benchmark (L=10.0): lam1=2.33810741, lam2=4.08794946, R=1.74840106 (6dp=1.748401)
+    V(x) = x^2                                    : lam1= 3.00000, lam2= 7.00000, R=2.333333, R-R_lin=+0.584932
+    V(x) = x^3                                    : lam1= 3.45056, lam2= 9.52208, R=2.759572, R-R_lin=+1.011171
+    V(x) = max(0, x - 1) (flat shelf)             : lam1= 1.39770, lam2= 3.13703, R=2.244425, R-R_lin=+0.496024
+    V(x) = 0.2*x + 2*max(0, x - 0.8)              : lam1= 2.46041, lam2= 5.40039, R=2.194915, R-R_lin=+0.446514
+    V(x) = 0.5*x + max(0, x-0.6) + max(0, x-1.5)  : lam1= 2.62847, lam2= 5.66187, R=2.154052, R-R_lin=+0.405651
+    V(x) = cosh(x) - 1                            : lam1= 2.39808, lam2= 6.21697, R=2.592475, R-R_lin=+0.844074
+    V(x) = exp(x) - 1                             : lam1= 3.89623, lam2= 9.02516, R=2.316383, R-R_lin=+0.567982
+
+  [p=2.0, bc=N] Linear half-line benchmark (L=10.0): lam1=1.01879297, lam2=3.24819759, R=3.18828033 (6dp=3.188280)
+    V(x) = x^2                                    : lam1= 1.00000, lam2= 5.00000, R=5.000000, R-R_lin=+1.811720
+    V(x) = x^3                                    : lam1= 1.02295, lam2= 6.37029, R=6.227388, R-R_lin=+3.039108
+    V(x) = max(0, x - 1) (flat shelf)             : lam1= 0.41591, lam2= 2.36050, R=5.675524, R-R_lin=+2.487243
+    V(x) = 0.2*x + 2*max(0, x - 0.8)              : lam1= 0.78193, lam2= 4.07644, R=5.213311, R-R_lin=+2.025031
+    V(x) = 0.5*x + max(0, x-0.6) + max(0, x-1.5)  : lam1= 0.93546, lam2= 4.19423, R=4.483614, R-R_lin=+1.295333
+    V(x) = cosh(x) - 1                            : lam1= 0.76516, lam2= 4.22275, R=5.518796, R-R_lin=+2.330516
+    V(x) = exp(x) - 1                             : lam1= 1.42361, lam2= 6.35530, R=4.464212, R-R_lin=+1.275932
+
+  [p=2.5, bc=D] Linear half-line benchmark (L=10.0): lam1=2.27299397, lam2=4.21206099, R=1.85308938 (6dp=1.853089)
+    V(x) = x^2                                    : lam1= 3.02998, lam2= 8.02864, R=2.649734, R-R_lin=+0.796645
+    V(x) = x^3                                    : lam1= 3.60034, lam2=11.92650, R=3.312606, R-R_lin=+1.459516
+    V(x) = max(0, x - 1) (flat shelf)             : lam1= 1.30797, lam2= 3.24274, R=2.479210, R-R_lin=+0.626120
+    V(x) = 0.2*x + 2*max(0, x - 0.8)              : lam1= 2.44856, lam2= 5.84700, R=2.387936, R-R_lin=+0.534847
+    V(x) = 0.5*x + max(0, x-0.6) + max(0, x-1.5)  : lam1= 2.60534, lam2= 6.17977, R=2.371964, R-R_lin=+0.518874
+    V(x) = cosh(x) - 1                            : lam1= 2.36853, lam2= 7.30005, R=3.082102, R-R_lin=+1.229012
+    V(x) = exp(x) - 1                             : lam1= 4.01555, lam2=10.82546, R=2.695886, R-R_lin=+0.842796
+
+  [p=2.5, bc=N] Linear half-line benchmark (L=10.0): lam1=0.83055557, lam2=3.27193190, R=3.93944973 (6dp=3.939450)
+    V(x) = x^2                                    : lam1= 0.77711, lam2= 5.47167, R=7.041020, R-R_lin=+3.101570
+    V(x) = x^3                                    : lam1= 0.78811, lam2= 7.46069, R=9.466552, R-R_lin=+5.527102
+    V(x) = max(0, x - 1) (flat shelf)             : lam1= 0.28027, lam2= 2.37284, R=8.466266, R-R_lin=+4.526816
+    V(x) = 0.2*x + 2*max(0, x - 0.8)              : lam1= 0.58478, lam2= 4.30630, R=7.364011, R-R_lin=+3.424561
+    V(x) = 0.5*x + max(0, x-0.6) + max(0, x-1.5)  : lam1= 0.73095, lam2= 4.44669, R=6.083457, R-R_lin=+2.144007
+    V(x) = cosh(x) - 1                            : lam1= 0.57429, lam2= 4.62523, R=8.053813, R-R_lin=+4.114364
+    V(x) = exp(x) - 1                             : lam1= 1.16747, lam2= 7.15050, R=6.124773, R-R_lin=+2.185323
+
+=== 2. Secant / Knee Alignment Check and Strict Positivity Regime ===
+  [Knee pointwise] p=1.5 bc=D: crossings=[2.5095] | s=0.6015>=0, d=0.0000<=0, min((V-L)F)=0.00e+00, int(xF)=-0.33926, int(VF)=-0.02591
+  [Lemma 2 full]   p=1.5 bc=D: a=0.0000, b=1.6357 | int(F)=-0.0138<0, int(xF)=0.0315>0, min((V-L)F)=-7.21e-10, int(VF)=0.0380>0
+  [Knee pointwise] p=1.5 bc=N: crossings=[2.1114] | s=0.5264>=0, d=0.0000<=0, min((V-L)F)=-0.00e+00, int(xF)=-0.70223, int(VF)=0.05917
+  [Lemma 2 full]   p=1.5 bc=N: a=0.0000, b=1.0569 | int(F)=-0.0223<0, int(xF)=0.0532>0, min((V-L)F)=-0.00e+00, int(VF)=0.0387>0
+  [Knee pointwise] p=2.0 bc=D: crossings=[2.5089] | s=0.6014>=0, d=0.0000<=0, min((V-L)F)=0.00e+00, int(xF)=-0.51448, int(VF)=-0.10550
+  [Lemma 2 full]   p=2.0 bc=D: a=0.0000, b=1.9085 | int(F)=-0.0169<0, int(xF)=0.0323>0, min((V-L)F)=0.00e+00, int(VF)=0.0457>0
+  [Knee pointwise] p=2.0 bc=N: crossings=[2.0821] | s=0.5197>=0, d=0.0000<=0, min((V-L)F)=-0.00e+00, int(xF)=-1.16215, int(VF)=0.02144
+  [Lemma 2 full]   p=2.0 bc=N: a=0.0000, b=1.2032 | int(F)=-0.0281<0, int(xF)=0.0720>0, min((V-L)F)=-0.00e+00, int(VF)=0.0556>0
+  [Knee pointwise] p=2.5 bc=D: crossings=[2.5637] | s=0.6099>=0, d=0.0000<=0, min((V-L)F)=0.00e+00, int(xF)=-0.67827, int(VF)=-0.18127
+  [Lemma 2 full]   p=2.5 bc=D: a=0.3610, b=2.0968 | int(F)=-0.0196<0, int(xF)=0.0282>0, min((V-L)F)=0.00e+00, int(VF)=0.0466>0
+  [Knee pointwise] p=2.5 bc=N: crossings=[2.0859] | s=0.5206>=0, d=0.0000<=0, min((V-L)F)=-1.42e-19, int(xF)=-1.76059, int(VF)=-0.00264
+  [Lemma 2 full]   p=2.5 bc=N: a=0.0000, b=1.3137 | int(F)=-0.0323<0, int(xF)=0.0859>0, min((V-L)F)=-0.00e+00, int(VF)=0.0669>0
+
+ALL CONVEX POTENTIAL & SECANT CHECKS PASSED

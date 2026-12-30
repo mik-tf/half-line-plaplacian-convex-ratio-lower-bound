@@ -1,0 +1,31 @@
+{
+  "title": "Sharp Half-Line Eigenvalue Ratio Lower Bounds for Increasing Convex Potentials with V(0) = 0 Under Both Left Boundaries",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/half-line-plaplacian-convex-ratio-lower-bound",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For every 1 &lt; p &lt; infinity and every nondecreasing convex potential V on [0, infinity) with V(0) = 0 and V(x) -&gt; infinity as x -&gt; infinity, we prove that the ratio of the second eigenvalue to the first eigenvalue of the half-line p-Laplacian operator -(|u'|^(p-2) u')' + V(x)|u|^(p-2) u = lambda |u|^(p-2) u under either Dirichlet u(0) = 0 or Neumann u'(0) = 0 is bounded below by the corresponding linear-potential ratio lambda_{2,p}(x)/lambda_{1,p}(x), with equality if and only if V(x) = cx (c &gt; 0). At p = 2, the sharp minima are |a_2|/|a_1| = 1.74840104686512817015... (Dirichlet) and |a'_2|/|a'_1| = 3.18828032051225960672... (Neumann). The proof uses finite-interval Dirichlet truncation on [0, L] with a linear comparison shift Q = tV + cx, an exact scaled boundary identity, a secant/knee exclusion argument, and uniform-convexity rigidity as L -&gt; infinity.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "p-Laplacian",
+    "eigenvalue ratio",
+    "convex potential",
+    "half-line Sturm-Liouville",
+    "Airy zeros",
+    "Dirichlet truncation"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,46 @@
+=== Adversarial Boundary-Hypothesis Scan (Theorem 1) ===
+Status: RUNNING
+
+[1] Extreme Exponent Boundary Checks (p in {1.15, 1.25, 4.0, 5.0}, both BCs):
+  p=1.15 bc=D: R(x)=1.490359 < R(x^2)=1.724014, R((x-0.8)+)=1.689934
+  p=1.15 bc=N: R(x)=1.976966 < R(x^2)=2.480040, R((x-0.8)+)=2.546277
+  p=1.25 bc=D: R(x)=1.529805 < R(x^2)=1.802639, R((x-0.8)+)=1.751913
+  p=1.25 bc=N: R(x)=2.119572 < R(x^2)=2.728920, R((x-0.8)+)=2.798444
+  p=4.00 bc=D: R(x)=2.069232 < R(x^2)=3.445990, R((x-0.8)+)=2.748662
+  p=4.00 bc=N: R(x)=6.350016 < R(x^2)=16.236833, R((x-0.8)+)=20.713556
+  p=5.00 bc=D: R(x)=2.166717 < R(x^2)=3.871255, R((x-0.8)+)=2.988618
+  p=5.00 bc=N: R(x)=8.047946 < R(x^2)=25.274085, R((x-0.8)+)=39.254312
+
+[2] Additive-offset check when V(0) = 0 is violated (V(x) = c0 + x):
+  p=1.5 bc=D: R(5+x)=1.196168 < R(x)=1.614338 (bound violated when V(0) > 0)
+  p=1.5 bc=N: R(5+x)=1.295462 < R(x)=2.470118 (bound violated when V(0) > 0)
+  p=2.0 bc=D: R(5+x)=1.238460 < R(x)=1.748401 (bound violated when V(0) > 0)
+  p=2.0 bc=N: R(5+x)=1.370407 < R(x)=3.188280 (bound violated when V(0) > 0)
+  p=2.5 bc=D: R(5+x)=1.266612 < R(x)=1.853089 (bound violated when V(0) > 0)
+  p=2.5 bc=N: R(5+x)=1.418721 < R(x)=3.939450 (bound violated when V(0) > 0)
+
+[3] Exploratory check when convexity is dropped (concave V(x) = sqrt(x) and ln(1+x)):
+  p=1.5 bc=D V=sqrt(x): R=1.344807 < R(x)=1.614338 (violated without convexity)
+  p=1.5 bc=D V=ln(1+x): R=1.359718 < R(x)=1.614338 (violated without convexity)
+  p=1.5 bc=N V=sqrt(x): R=1.801678 < R(x)=2.470118 (violated without convexity)
+  p=1.5 bc=N V=ln(1+x): R=1.969706 < R(x)=2.470118 (violated without convexity)
+  p=2.0 bc=D V=sqrt(x): R=1.391252 < R(x)=1.748401 (violated without convexity)
+  p=2.0 bc=D V=ln(1+x): R=1.404202 < R(x)=1.748401 (violated without convexity)
+  p=2.0 bc=N V=sqrt(x): R=2.085790 < R(x)=3.188280 (violated without convexity)
+  p=2.0 bc=N V=ln(1+x): R=2.378235 < R(x)=3.188280 (violated without convexity)
+  p=2.5 bc=D V=sqrt(x): R=1.424326 < R(x)=1.853089 (violated without convexity)
+  p=2.5 bc=D V=ln(1+x): R=1.439730 < R(x)=1.853089 (violated without convexity)
+  p=2.5 bc=N V=sqrt(x): R=2.341199 < R(x)=3.939450 (violated without convexity)
+  p=2.5 bc=N V=ln(1+x): R=2.791102 < R(x)=3.939450 (violated without convexity)
+
+[4] Bounded increasing potential check (V(x) = x/(1 + x) on [0, 8], violating both convexity and unboundedness):
+  p=2.0 bc=D V=x/(1+x) on [0,8]: R=1.488637 vs R(x)=1.748401
+  p=2.0 bc=N V=x/(1+x) on [0,8]: R=1.889117 vs R(x)=3.188280
+
+[5] Truncation Identity Residual on Extreme Exponents (p=1.25, 4.0, L=4.0, c=1.0):
+  p=1.25 bc=D: LHS=0.06654358, RHS=0.06655528, err=1.17e-05
+  p=1.25 bc=N: LHS=0.01508017, RHS=0.01508227, err=2.11e-06
+  p=4.00 bc=D: LHS=2.27723618, RHS=2.27722367, err=1.25e-05
+  p=4.00 bc=N: LHS=0.93638752, RHS=0.93639077, err=3.24e-06
+
+Status: PASS (all exploratory hypothesis-boundary and residual checks completed)

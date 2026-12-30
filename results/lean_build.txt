@@ -1,0 +1,53 @@
+=== Host: remote-linux-build-host | Toolchain: leanprover/lean4:v4.36.0 ===
+⚠ [6892/6896] Replayed HalfLinePLaplacian.Core
+warning: HalfLinePLaplacian/Core.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLinePLaplacian/Core.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLinePLaplacian/Core.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLinePLaplacian/Core.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6893/6896] Ran HalfLinePLaplacian.Core:irArts
+warning: HalfLinePLaplacian/Core.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLinePLaplacian/Core.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLinePLaplacian/Core.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLinePLaplacian/Core.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6896 jobs).
+--- AxiomsCheck.lean ---
+'HalfLinePLaplacian.right_flank_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfLinePLaplacian.secant_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfLinePLaplacian.wall_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- leanchecker HalfLinePLaplacian.Core ---
+LEANCHECKER_EXIT=0
+--- Challenge.lean sha256sum ---
+acb1b798026d166c493b62a8b9d02d4c4227e9e18b22e873b68d4d04130a0f13  lean/Challenge.lean
+--- lean-challenge-check ---
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "acb1b798026d166c493b62a8b9d02d4c4227e9e18b22e873b68d4d04130a0f13",
+  "lines": 61,
+  "theorems": [
+    "HalfLinePLaplacian.right_flank_required",
+    "HalfLinePLaplacian.secant_strict",
+    "HalfLinePLaplacian.wall_contradiction"
+  ],
+  "modules": [
+    "HalfLinePLaplacian"
+  ],
+  "axioms": {
+    "HalfLinePLaplacian.right_flank_required": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HalfLinePLaplacian.secant_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HalfLinePLaplacian.wall_contradiction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
