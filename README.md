@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822366.svg)](https://doi.org/10.5281/zenodo.25822366)
+
+Archived at [doi:10.5281/zenodo.25822366](https://doi.org/10.5281/zenodo.25822366).
 
 For every $1 < p < \infty$ and every nondecreasing convex potential $V : [0, \infty) \to [0, \infty)$ with $V(0) = 0$ and $\lim_{x \to \infty} V(x) = \infty$, the first two eigenvalues $0 < \lambda_{1,p}(V) < \lambda_{2,p}(V)$ of the half-line $p$-Laplacian problem $-\bigl(|u'|^{p-2}u'\bigr)' + V(x)|u|^{p-2}u = \lambda |u|^{p-2}u$ under either Dirichlet $u(0) = 0$ or Neumann $u'(0) = 0$ satisfy the sharp global lower bound $\lambda_{2,p}(V)/\lambda_{1,p}(V) \ge \lambda_{2,p}(x)/\lambda_{1,p}(x)$, with equality if and only if $V(x) = cx$ ($c > 0$).
 
@@ -40,7 +44,7 @@ The Lean 4 implementation (`lean/HalfLinePLaplacian/Core.lean`, matching `lean/C
 
 ## Cite as
 
-Michaël Perreault, *Sharp Half-Line Eigenvalue Ratio Lower Bounds for Increasing Convex Potentials with V(0) = 0 Under Both Left Boundaries*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Half-Line Eigenvalue Ratio Lower Bounds for Increasing Convex Potentials with V(0) = 0 Under Both Left Boundaries*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

@@ -2,7 +2,7 @@
 title: "Sharp Half-Line Eigenvalue Ratio Lower Bounds for Increasing Convex Potentials with V(0) = 0 Under Both Left Boundaries"
 description: "For 1 < p < infinity and nondecreasing convex V on [0, infinity) with V(0) = 0 and V(infinity) = infinity, the ratio lambda_{2,p}(V)/lambda_{1,p}(V) under Dirichlet u(0) = 0 or Neumann u'(0) = 0 is minimized uniquely by V(x) = cx, yielding |a_2|/|a_1| and |a'_2|/|a'_1| at p = 2."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 35P15, 49R05 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822366](https://doi.org/10.5281/zenodo.25822366). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -341,7 +341,7 @@ Theorem \ref{thm:main} establishes that linear potentials $V(x) = cx$ ($c > 0$) 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/half-line-plaplacian-convex-ratio-lower-bound; the archived DOI is added in version 1.0.1. Running `make check`, `make figures`, `make pdf`, and `make lean` reproduces the numerical checks, figures, PDFs, and Lean 4 builds.
+The code and data are archived at https://github.com/mik-tf/half-line-plaplacian-convex-ratio-lower-bound (DOI: 10.5281/zenodo.25822366). Running `make check`, `make figures`, `make pdf`, and `make lean` reproduces the numerical checks, figures, PDFs, and Lean 4 builds.
 
 # Acknowledgements {#sec.ack .unnumbered}
 

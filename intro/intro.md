@@ -2,7 +2,7 @@
 title: "The straight ramp wins: sharp half-line eigenvalue ratios for convex potentials starting at zero"
 description: "A plain-language introduction to the paper: among all nondecreasing convex potentials starting at zero on a half-line, the simple linear ramp minimizes the ratio of the second vibration energy to the first."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "The straight ramp wins"
 
 **Keywords.** $p$-Laplacian; eigenvalue ratio; convex potential; half-line; Airy function.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822366](https://doi.org/10.5281/zenodo.25822366). This text is licensed under CC BY 4.0.*
 
 # Confinement on a half-line {#sec.halfline}
 
